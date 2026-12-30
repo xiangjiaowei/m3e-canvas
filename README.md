@@ -1,3 +1,5 @@
+> **Attribution / 出处说明**：本仓库是 [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas) 的副本，原作者为 lnkiai，遵循 MIT 许可证（见 LICENSE）。This repository is a copy of [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas) by lnkiai, used under the MIT License. Please star and support the original project.
+
 <p align="center">
   <img src="app/icon.svg" width="72" alt="" />
 </p>
